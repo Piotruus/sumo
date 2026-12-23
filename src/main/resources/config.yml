@@ -1,0 +1,28 @@
+swiat: sumo
+harmonogram:
+  wlaczony: true
+  strefa: "Europe/Warsaw"
+  godziny: ["16:00", "18:00"]
+zapisy:
+  czas: 60
+  min-graczy: 2
+  max-graczy: 32
+  przypomnienia: [30, 10, 5]
+walka:
+  odliczanie: 3
+  limit-czasu: 90
+  wysokosc-odpadniecia: 60
+# komendy dozwolone na evencie i w swiecie sumo (admini moga wszystko)
+dozwolone-komendy: ["/sumo opusc", "/sumo dolacz"]
+# format: "MATERIAL ilosc slot" (slot 0-8 to pasek)
+ekwipunek:
+  trybuny: ["BARRIER 1 8"]   # bariera = kliknij, aby wyjsc
+  walka: []                  # pusto = walka golymi rekami
+nagrody:
+  zwyciezca:
+    - "give %player% diamond 16"
+    - "eco give %player% 5000"
+  drugie-miejsce:
+    - "eco give %player% 2000"
+  za-udzial:
+    - "eco give %player% 100"

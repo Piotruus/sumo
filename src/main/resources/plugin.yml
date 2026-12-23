@@ -1,0 +1,11 @@
+name: Sumo
+version: '1.0'
+main: pl.sumo.Sumo
+api-version: '1.21'
+softdepend: [Multiverse-Core, Multiverse-Inventories]
+commands:
+  sumo:
+    description: Event sumo
+permissions:
+  sumo.admin:
+    default: op
